@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Iwuoha Anointed Nmesoma 👋
 
-<!--
-**Iwuohaanointed/iwuohaanointed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎧 DJ | 🎨 Website Designer | 📹 Videographer | 🖌️ Intuitive Graphic Designer
 
-Here are some ideas to get you started:
+I am a multi-disciplinary creative professional and student, blending technical design with artistic expression. From crafting digital interfaces to producing high-energy musical experiences, I focus on visual and auditory storytelling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Creative Projects & Focus
+* **Lagos to Jozi Mixtape**: A 2-hour Afrobeat and Amapiano project under the brand **DJ Donny Nigeria**.
+* **Visual Storytelling**: Professional videography and intuitive graphic design for branding and social media.
+* **Academic Studies**: Currently engaged in Microbiology and Forensic Science coursework.
+
+## 🛠 Skills & Expertise
+* **Design**: Website Design and Intuitive Graphic Design (Logos, Flyers, Branding).
+* **Media**: Professional DJing and Videography.
+* **Digital Entrepreneurship**: Gadget sales (Laptops/Smartphones) and Social Media Management.
+* **Markets**: Financial market analysis, including Forex and Cryptocurrency (Solana/Bybit).
+
+## 📫 Connect with Me
+* **Instagram**: @[
+* **Facebook**: @
+* **Inquiries**: miralliynmesoma@gmail.com
+
+## 💿 Featured Projects
+* **[Lagos to Jozi Mixtape](https://audiomack.com/djdonny/song/dj-donny-lagos-to-jozi-mixtapemp3)**: A completed 2-hour Afrobeat and Amapiano journey by **DJ Donny Nigeria**.
+* **Visual Storytelling**: Professional videography and intuitive graphic design for branding and social media.
+* **Academic Studies**: Advanced coursework in Microbiology and Forensic Science.
+  
+
+> "Merging intuition with design to create memorable digital experiences."
