@@ -1,6 +1,4 @@
 # Hi, I'm Iwuoha Anointed Nmesoma 👋
-<img width="1903" height="1664" alt="image" src="https://github.com/user-attachments/assets/a50b753a-06c1-4ae6-8d1a-103d183ef55e" />
-
 
 ### 🎧 DJ | 🎨 Website Designer | 📹 Videographer | 🖌️ Intuitive Graphic Designer
 
@@ -17,11 +15,11 @@ I am a multi-disciplinary creative professional and student, blending technical 
 * **Design**: Website Design and Intuitive Graphic Design (Logos, Flyers, Branding).
 * **Media**: Professional DJing and Videography.
 * **Digital Entrepreneurship**: Gadget sales (Laptops/Smartphones) and Social Media Management.
-* **Markets**: Financial market analysis, including Forex and Cryptocurrency (Solana/Bybit).
 
 ## 📫 Connect with Me
-* **Instagram**: @[
-* **Facebook**: @
+* **Instagram**: [dj_donnynigeria](https://www.instagram.com/dj_donnynigeria/)
+* **Facebook**: [DJ Donny Nigeria](https://www.facebook.com/DJ.Donny.Nigeria/)
+* **LinkedIn**: [Anointed Iwuoha](https://www.linkedin.com/in/anointed-iwuoha-276883301)
 * **Inquiries**: miralliynmesoma@gmail.com
 
 ## 💿 Featured Projects
