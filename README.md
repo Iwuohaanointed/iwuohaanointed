@@ -1,4 +1,6 @@
 # Hi, I'm Iwuoha Anointed Nmesoma 👋
+<img width="1903" height="1664" alt="image" src="https://github.com/user-attachments/assets/a50b753a-06c1-4ae6-8d1a-103d183ef55e" />
+
 
 ### 🎧 DJ | 🎨 Website Designer | 📹 Videographer | 🖌️ Intuitive Graphic Designer
 
@@ -23,7 +25,7 @@ I am a multi-disciplinary creative professional and student, blending technical 
 * **Inquiries**: miralliynmesoma@gmail.com
 
 ## 💿 Featured Projects
-* **[Lagos to Jozi Mixtape](https://audiomack.com/djdonny/song/dj-donny-lagos-to-jozi-mixtapemp3)**: A completed 2-hour Afrobeat and Amapiano journey by **DJ Donny Nigeria**.
+**[![Listen on Audiomack](https://img.shields.io/badge/Listen%20on-Audiomack-orange?style=for-the-badge&logo=audiomack)](https://audiomack.com/djdonny/song/dj-donny-lagos-to-jozi-mixtapemp3)**: A completed 2-hour Afrobeat and Amapiano journey by **DJ Donny Nigeria**.
 * **Visual Storytelling**: Professional videography and intuitive graphic design for branding and social media.
 * **Academic Studies**: Advanced coursework in Microbiology and Forensic Science.
   
